@@ -3,12 +3,12 @@
 Este es un proyecto para aprender Git y GitHub.
 
 ## Autor
-- Yasmin Ruffinengo Flow
+- Yasmin Ruffinengo. No tengo flow :(
 
 ## Descripción
 En este trabajo:
 - Creo un README
-- Emm por ahora nada mas.
+- Ahora estoy en la rama cambios-readme
 
 ## Notas
 Este README no fue modificado aun.
